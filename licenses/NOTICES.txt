@@ -1,0 +1,37 @@
+Christmas Photobooth - third-party notices
+==========================================
+
+This app bundles the following third-party files. Everything runs on the
+device; none of these files contact a server at runtime.
+
+1. Pretendard (fonts/PretendardVariable.woff2)
+   Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard)
+   SIL Open Font License 1.1 - see OFL-Pretendard.txt
+
+2. Pinyon Script (fonts/pinyon-script.woff2)
+   Copyright 2024 The Pinyon Project Authors (https://github.com/SorkinType/Pinyon)
+   SIL Open Font License 1.1 - see OFL-PinyonScript.txt
+
+3. Playfair Display (fonts/playfair-500.woff2, fonts/playfair-italic.woff2)
+   Copyright 2017 The Playfair Display Project Authors
+   (https://github.com/clauseggers/Playfair-Display)
+   SIL Open Font License 1.1 - see OFL-PlayfairDisplay.txt
+
+4. MediaPipe Selfie Segmentation 0.1.1675465747 (vendor/selfie_segmentation/)
+   Copyright The MediaPipe Authors (https://github.com/google/mediapipe)
+   Apache License 2.0 - see Apache-2.0-MediaPipe.txt
+   Used unmodified, only for the optional "blue-grey cloth" background.
+
+5. MediaPipe Tasks Vision 0.10.21 (vendor/tasks_vision/)
+   Copyright The MediaPipe Authors (https://github.com/google-ai-edge/mediapipe)
+   Apache License 2.0 - see Apache-2.0-MediaPipe.txt
+   Used unmodified, only to find where heads are so the Santa hat can be
+   placed. This release contains no usage-metrics code.
+
+6. BlazeFace short-range face detection model, float16, version 1
+   (vendor/tasks_vision/blaze_face_short_range.tflite)
+   Copyright The MediaPipe Authors
+   Apache License 2.0 - see Apache-2.0-MediaPipe.txt
+
+Knit patterns, the Santa hat, booth artwork, icons and sound effects are drawn or
+synthesized by the app's own code. No music files are included.
